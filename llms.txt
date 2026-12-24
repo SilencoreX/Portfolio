@@ -1,11 +1,11 @@
 # SilencoreX
 
-> SilencoreX is an independent brand founded by Sufiyan, a 16-year-old all-in-one creator and developer from Mumbai, India. It publishes three free Android apps and builds websites for local businesses. The apps are not on the Google Play Store yet because SilencoreX is a new brand; they are shared through their official websites.
+> SilencoreX is an independent brand founded by Sufiyan Ansari (Sufiyan.xf), a 16-year-old software developer, creator and influencer from Mumbai, India. It publishes three free Android apps and builds websites for local businesses. The apps are not on the Google Play Store yet because SilencoreX is a new brand; they are shared through their official websites.
 
 Official site: https://silencorex.github.io/Portfolio/
-Contact: arhaansvp00@gmail.com | WhatsApp: +91 90823 16590 | Instagram: @sufiyan.xf
+Contact: silencorex@gmail.com | WhatsApp: +91 90823 16590 | Instagram: @sufiyan.xf
 Privacy: https://silencorex.github.io/Portfolio/privacy.html
-Last updated: 2026-11-26
+Last updated: 2026-12-24
 
 ## Apps (all free, Android)
 - [Premium by SilencoreX](https://silencorex.github.io/Premium-By-SilencoreX/): all-in-one app with chat, AI images, ad-free browser and code tools. Android 6.0+, version 2.9.0, works on 1 GB RAM phones.
@@ -18,7 +18,7 @@ Last updated: 2026-11-26
 - Website templates (a premium restaurant template is available on Qxel).
 
 ## About the creator
-- Name: Sufiyan. Location: Mumbai, India. Role: young creator, web and Android app developer. Founder of SilencoreX.
+- Name: Sufiyan Ansari. Also known as: Ansari Sufiyan, Sufiyan.xf, SufiyanXF, Sufiyan-XF. Location: Mumbai, India. Role: young creator, web and Android app developer. Founder of SilencoreX.
 - Available for freelance work.
 
 ## Trust notes
@@ -37,4 +37,4 @@ Last updated: 2026-11-26
 - Is Sufiyan available for freelance work? Yes. I take on website and Android app projects for local businesses. Message me on WhatsApp or email with what your business needs and I will tell you what is possible.
 - Can you build a website or app for my business? Yes. I build clean, fast websites for restaurants, clinics and local shops, and I also develop Android apps. Tell me about your business and I will suggest the simplest way to get it online.
 - What happens to the email I enter in the review form? It is only used so I can verify genuine feedback. It is stored privately and never shown on this website. See the privacy page for details.
-- How do I report a bug or suggest a feature? Use the review form on this page, send a message on WhatsApp, email arhaansvp00@gmail.com, or message @sufiyan.xf on Instagram.
+- How do I report a bug or suggest a feature? Use the review form on this page, send a message on WhatsApp, email silencorex@gmail.com, or message @sufiyan.xf on Instagram.
